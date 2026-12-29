@@ -118,13 +118,13 @@ export default function HomePage() {
               Kandy &amp; Islandwide Private Chauffeurs • 24/7
             </p>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-semibold leading-[1.08] tracking-tight text-ivory">
-              Discover Sri Lanka. Travel Beyond Ordinary.
+              Discover Sri Lanka With Your Own Private Driver
             </h1>
             <p className="mt-6 text-base sm:text-lg lg:text-xl text-ivory/85 leading-relaxed max-w-2xl">
-              Explore the beauty of Sri Lanka with your own private driver. From
-              ancient kingdoms and misty mountains to golden beaches and
-              unforgettable wildlife experiences, let us make your journey
-              effortless.
+              Travel beyond the ordinary. From ancient kingdoms and misty
+              mountains to golden beaches and unforgettable wildlife, your
+              dedicated English-speaking chauffeur makes every mile of the
+              island effortless.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">

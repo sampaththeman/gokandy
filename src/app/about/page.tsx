@@ -110,8 +110,61 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Genuine Reviews */}
+        {/* What to Expect */}
         <div className="mt-20 pt-16 border-t border-forest/10">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark">
+              What to Expect
+            </p>
+            <h2 className="font-serif text-3xl font-semibold text-forest mt-2">
+              Private Travel, Planned Around You
+            </h2>
+            <p className="mt-5 text-ink-muted leading-relaxed">
+              Go Kandy Taxi &amp; Tours is a private chauffeur and tour service
+              based in Kandy, Sri Lanka&apos;s hill capital, serving visitors
+              right across the island. Every journey is a dedicated private
+              hire&nbsp;&mdash; never a shared bus or a rigid group tour&nbsp;&mdash;
+              so you set the pace, choose the stops, and travel on your own
+              schedule from the moment you land to your final farewell.
+            </p>
+            <p className="mt-4 text-ink-muted leading-relaxed">
+              Our drivers are background-verified, English-speaking local
+              chauffeurs who know Sri Lanka&apos;s mountain passes, heritage
+              sites, and coastal roads first-hand. They are experienced hosting
+              international guests&nbsp;&mdash; regularly welcoming travellers
+              from the United Kingdom, United States, Europe, India, Pakistan,
+              and Malaysia&nbsp;&mdash; and pair safe, unhurried driving with
+              genuine Sri Lankan hospitality, local food recommendations, and
+              honest advice on what is worth your time.
+            </p>
+            <p className="mt-4 text-ink-muted leading-relaxed">
+              Choose from a modern, air-conditioned fleet to match your group:
+              private sedans for couples and airport transfers, executive SUVs
+              for hill-country routes, family vans for groups of four to eight,
+              and touring mini-coaches for larger parties. Each vehicle is kept
+              clean and well maintained, with complimentary bottled water as
+              standard.
+            </p>
+            <p className="mt-4 text-ink-muted leading-relaxed">
+              From Kandy we cover the whole island: 24/7 flight-tracked airport
+              transfers from Colombo Bandaranaike International Airport (CMB),
+              the Cultural Triangle of Sigiriya, Dambulla, Anuradhapura, and
+              Polonnaruwa, the tea-country highlands of Nuwara Eliya and Ella,
+              the southern coast around Galle and Mirissa, the wildlife parks of
+              Yala and Udawalawe, and the eastern beaches of Trincomalee.
+            </p>
+            <p className="mt-4 text-ink-muted leading-relaxed">
+              Booking is refreshingly simple. Share your arrival details, route,
+              and passenger count over WhatsApp, and we reply with vehicle
+              options, realistic driving times, and a clear all-inclusive quote
+              covering vehicle, fuel, and driver expenses&nbsp;&mdash; no hidden
+              charges and no complicated prepayment portals.
+            </p>
+          </div>
+        </div>
+
+        {/* Genuine Reviews */}
+        <div className="mt-16 pt-16 border-t border-forest/10">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark">
               {SITE_CONFIG.googleRating.ratingValue}/5 Google Rating ({SITE_CONFIG.googleRating.reviewCount} Reviews)

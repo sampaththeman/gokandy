@@ -31,6 +31,67 @@ export default function DestinationsPage() {
         </div>
       </section>
 
+      {/* Quick-reference summary table */}
+      <section className="pt-14 lg:pt-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-forest">
+          Sri Lanka Destinations at a Glance
+        </h2>
+        <p className="mt-3 text-sm text-ink-muted max-w-3xl leading-relaxed">
+          Approximate private-car driving times from Colombo Bandaranaike
+          International Airport (CMB) and the best months to visit each region.
+          Every route is privately chauffeured and fully customizable.
+        </p>
+
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-forest/10 shadow-sm">
+          <table className="w-full text-left text-sm border-collapse">
+            <caption className="sr-only">
+              Sri Lanka destinations with driving time from Colombo Airport (CMB)
+              and best time to visit
+            </caption>
+            <thead>
+              <tr className="bg-forest text-ivory">
+                <th scope="col" className="px-4 py-3 font-semibold">
+                  Destination
+                </th>
+                <th scope="col" className="px-4 py-3 font-semibold">
+                  Region
+                </th>
+                <th scope="col" className="px-4 py-3 font-semibold">
+                  Drive from Colombo Airport (CMB)
+                </th>
+                <th scope="col" className="px-4 py-3 font-semibold">
+                  Best Time to Visit
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {DESTINATIONS.map((dest, idx) => (
+                <tr
+                  key={dest.slug}
+                  className={idx % 2 === 1 ? "bg-sand/40" : "bg-white"}
+                >
+                  <th
+                    scope="row"
+                    className="px-4 py-3 font-semibold text-forest align-top"
+                  >
+                    {dest.name}
+                  </th>
+                  <td className="px-4 py-3 text-ink-muted align-top">
+                    {dest.region}
+                  </td>
+                  <td className="px-4 py-3 text-ink align-top">
+                    {dest.travelFromCmb}
+                  </td>
+                  <td className="px-4 py-3 text-ink align-top">
+                    {dest.bestTime}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       <section className="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {DESTINATIONS.map((dest, idx) => (
           <article
