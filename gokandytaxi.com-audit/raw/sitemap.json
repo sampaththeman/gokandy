@@ -1,0 +1,128 @@
+{
+  "target": "https://gokandytaxi.com",
+  "robots_url": "https://gokandytaxi.com/robots.txt",
+  "declared": [
+    {
+      "url": "https://gokandytaxi.com/sitemap.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://gokandytaxi.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "urlset",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://gokandytaxi.com/sitemap.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "urlset",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://gokandytaxi.com/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://gokandytaxi.com/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://gokandytaxi.com/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null,
+  "expanded": {
+    "files": [
+      {
+        "url": "https://gokandytaxi.com/sitemap.xml",
+        "query_redacted": false,
+        "source": "robots.txt",
+        "status_code": 200,
+        "kind": "urlset",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 3036,
+        "decompressed_bytes": null,
+        "url_count": 18,
+        "child_count": 0,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 18,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": "2026-12-15",
+        "lastmod_newest": "2026-12-15",
+        "lastmod_most_common": "2026-12-15",
+        "lastmod_identical_share": 1.0,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": [
+          "https://gokandytaxi.com",
+          "https://gokandytaxi.com/itineraries",
+          "https://gokandytaxi.com/destinations",
+          "https://gokandytaxi.com/services",
+          "https://gokandytaxi.com/about",
+          "https://gokandytaxi.com/contact",
+          "https://gokandytaxi.com/privacy-policy",
+          "https://gokandytaxi.com/terms",
+          "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+          "https://gokandytaxi.com/itineraries/hill-country-escape",
+          "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+          "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+          "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+          "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+          "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+          "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+          "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+          "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat"
+        ]
+      }
+    ],
+    "totals": {
+      "sitemap_files": 1,
+      "total_urls": 18,
+      "unique_urls": 18,
+      "duplicates_within_files": 0,
+      "duplicates_across_files": 0,
+      "invalid_locs": 0
+    },
+    "children": {
+      "limit": 50,
+      "listed": 0,
+      "fetched": 0,
+      "skipped": 0
+    },
+    "truncated": false,
+    "sample_size": 20
+  }
+}

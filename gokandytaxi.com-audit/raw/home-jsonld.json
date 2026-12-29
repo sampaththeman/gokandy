@@ -1,0 +1,106 @@
+{
+  "block_count": 1,
+  "processed_count": 1,
+  "total_bytes": 2983,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 2983,
+      "valid": true,
+      "types": [
+        "AggregateRating",
+        "Answer",
+        "FAQPage",
+        "GeoCoordinates",
+        "PostalAddress",
+        "Question",
+        "TaxiService"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TaxiService",
+            "name": "Go Kandy Taxi & Tours",
+            "url": "https://gokandytaxi.com",
+            "telephone": "+94 71 920 8165",
+            "email": "info@gokandytaxi.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "325A William Gopallawa Mawatha",
+              "addressLocality": "Kandy",
+              "postalCode": "21000",
+              "addressCountry": "LK"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 7.2914,
+              "longitude": 80.6354
+            },
+            "openingHours": "Mo-Su 00:00-23:59",
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.8,
+              "reviewCount": 20
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much is a private taxi from Colombo Airport (CMB) to Kandy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A private airport transfer from Bandaranaike International Airport (CMB) to Kandy typically ranges between 10,000 LKR and 15,000 LKR depending on your chosen vehicle type (sedan, SUV, or family van) and arrival time. Message us on WhatsApp with your flight details for an exact, all-inclusive quote with no hidden charges."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are your drivers English-speaking and experienced with international travellers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. All Go Kandy Taxi chauffeurs are verified local Sri Lankan drivers who speak English, know the island's mountain roads and cultural sites intimately, and regularly host guests from the UK, US, Europe, India, Pakistan, and Malaysia."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I customize an itinerary or add extra sightseeing stops along the way?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Absolutely. Every tour and transfer is 100% private. Whether you want to stop at a tea factory between Kandy and Nuwara Eliya, visit Pinnawala on the way from the airport, or pause for photos at viewpoints, your itinerary adapts to your pace."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you provide 24/7 Colombo Airport pickups even for late-night flights?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, we operate 24 hours a day, 7 days a week. Our chauffeur tracks your flight arrival at Bandaranaike International Airport (CMB) and meets you in the arrivals hall with a name board, even if your flight is delayed."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I confirm my booking with Go Kandy Taxi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Simply send your route, travel dates, and passenger count via our WhatsApp enquiry form or directly to +94 71 920 8165. We confirm availability, vehicle options, and transparent pricing promptly without requiring complicated prepayment portals."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Should I take the Kandy to Ella scenic train or go by private car?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Many travellers enjoy the best of both worlds: your private chauffeur drops you at Kandy or Nanu Oya station with your luggage safely in the car, and meets you at Ella station! Or, if train tickets are sold out, we drive the stunning mountain route with stops at waterfalls and tea estates."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

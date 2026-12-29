@@ -1,0 +1,9 @@
+{
+  "status": "error",
+  "data": null,
+  "error": "Common Crawl ranking lookup was incomplete: Common Crawl scan exceeded the 500 MiB download limit",
+  "metadata": {
+    "source": "commoncrawl",
+    "release": "cc-main-2026-oct-nov-dec"
+  }
+}

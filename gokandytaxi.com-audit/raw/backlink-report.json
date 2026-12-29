@@ -1,0 +1,46 @@
+{
+  "domain": "gokandytaxi.com",
+  "generated_at": "2026-12-29",
+  "tier": 0,
+  "health_score": "INSUFFICIENT DATA",
+  "factors_scored": 0,
+  "factors_total": 7,
+  "cc_data": null,
+  "bing_data": null,
+  "dataforseo_data": null,
+  "sources_available": ["commoncrawl", "verify"],
+  "sources_with_data": [],
+  "notes": "Common Crawl latest graph release cc-main-2026-oct-nov-dec predates the domain launch (sitemap lastmod 2026-12-15); the domain is not present in the web graph and a scan exceeded the 500 MiB download limit. No Bing or DataForSEO credentials. No known inbound links to verify.",
+  "scoring_factors": {
+    "referring_domain_count": {"source": "not-assessed", "value": "Not Assessed"},
+    "domain_quality_distribution": {"source": "not-assessed", "value": "Not Assessed"},
+    "anchor_text_naturalness": {"source": "not-assessed", "value": "Not Assessed"},
+    "toxic_link_ratio": {"source": "not-assessed", "value": "Not Assessed"},
+    "link_velocity_trend": {"source": "not-assessed", "value": "Not Assessed"},
+    "follow_nofollow_ratio": {"source": "not-assessed", "value": "Not Assessed"},
+    "geographic_relevance": {"source": "not-assessed", "value": "Not Assessed"}
+  },
+  "findings": [
+    {
+      "id": "domain-newer-than-cc-graph",
+      "section": "profile_overview",
+      "severity": "info",
+      "source": "not-assessed",
+      "summary": "Common Crawl's latest web-graph release (cc-main-2026-oct-nov-dec) predates the domain's ~2026-12-15 launch, so gokandytaxi.com is not in the graph. No domain-level rank/presence data is available."
+    },
+    {
+      "id": "no-premium-sources",
+      "section": "profile_overview",
+      "severity": "info",
+      "source": "not-assessed",
+      "summary": "No Bing Webmaster API key and no DataForSEO extension. Referring domains, anchor text, toxic links, and link velocity cannot be measured."
+    },
+    {
+      "id": "no-known-links-to-verify",
+      "section": "link_velocity",
+      "severity": "info",
+      "source": "not-assessed",
+      "summary": "No known inbound links supplied or discovered, so the verification crawler has nothing to check."
+    }
+  ]
+}
