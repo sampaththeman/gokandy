@@ -1,0 +1,130 @@
+{
+  "url": "https://gokandytaxi.com/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
+    "title_length": 65,
+    "title_count": 1,
+    "meta_description": "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport (CMB) transfers, bespoke multi-day Sri Lanka itineraries, and verified local chauffeurs based in Kandy.",
+    "meta_description_length": 172,
+    "h1": [
+      "Discover Sri Lanka. Travel Beyond Ordinary."
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": null,
+    "canonical_status": "missing",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 15,
+      "content_total": 1,
+      "control_total": 14,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 15,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 75,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 24,
+      "query_params": []
+    },
+    "html_bytes": 228161,
+    "dom": {
+      "nodes": 987,
+      "max_depth": 13,
+      "max_children": 48,
+      "widest_element": "body"
+    },
+    "open_graph": {
+      "og:title": "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
+      "og:description": "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport transfers and curated private tours across Sri Lanka.",
+      "og:url": "https://gokandytaxi.com",
+      "og:site_name": "Go Kandy Taxi & Tours",
+      "og:locale": "en_US",
+      "og:image": "https://gokandytaxi.com/images/destinations/hero-ella.jpg",
+      "og:image:width": "1600",
+      "og:image:height": "1067",
+      "og:image:alt": "Scenic Nine Arch Bridge in Ella, Sri Lanka - Go Kandy Taxi & Tours",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 1592,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.94
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "65 characters: Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries"
+    },
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "172 characters: Explore Sri Lanka with your own private driver. 24/7 Colombo Airport (CMB) transfers, bespoke multi-day Sri Lanka itineraries, and verified local chauffeurs based in Kandy."
+    },
+    {
+      "id": "missing-canonical",
+      "severity": "Medium",
+      "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+      "evidence": "no <link rel=\"canonical\"> with an href"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "15 of 15 images: /_next/image?url=%2Fimages%2Fdestinations%2Fhero-ella.jpg..., /_next/image?url=%2Fimages%2Fdestinations%2Fsigiriya.jpg&..., /_next/image?url=%2Fimages%2Fdestinations%2Fhero-ella.jp...",
+      "count": 15
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 4,
+    "Low": 0,
+    "total": 4,
+    "checks_run": 49
+  }
+}

@@ -47,8 +47,15 @@ export default function HomePage() {
         "@type": "TaxiService",
         name: SITE_CONFIG.name,
         url: SITE_CONFIG.url,
+        image: `${SITE_CONFIG.url}/images/destinations/hero-ella.jpg`,
         telephone: SITE_CONFIG.phoneDisplay,
         email: SITE_CONFIG.email,
+        priceRange: "$$",
+        areaServed: [
+          { "@type": "Country", name: "Sri Lanka" },
+          { "@type": "City", name: "Kandy" },
+          { "@type": "City", name: "Colombo" },
+        ],
         address: {
           "@type": "PostalAddress",
           streetAddress: "325A William Gopallawa Mawatha",
@@ -62,6 +69,7 @@ export default function HomePage() {
           longitude: SITE_CONFIG.geo.longitude,
         },
         openingHours: "Mo-Su 00:00-23:59",
+        sameAs: Object.values(SITE_CONFIG.social),
         aggregateRating: {
           "@type": "AggregateRating",
           ratingValue: SITE_CONFIG.googleRating.ratingValue,
@@ -96,7 +104,8 @@ export default function HomePage() {
             src="/images/destinations/hero-ella.jpg"
             alt="Nine Arch Bridge surrounded by lush Sri Lankan tea hills in Ella"
             fill
-            priority
+            preload
+            fetchPriority="high"
             className="object-cover object-center opacity-50"
             sizes="100vw"
           />

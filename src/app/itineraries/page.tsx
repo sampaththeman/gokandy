@@ -6,9 +6,9 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import { MessageCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Sri Lanka Tour Itineraries | 10 Curated Private Chauffeur Routes",
+  title: { absolute: "10 Sri Lanka Tour Itineraries | Go Kandy Taxi" },
   description:
-    "Explore 10 complete Sri Lanka private driver itineraries—from our 7-day Classic Discovery and 5-day Hill Country Escape to Yala Safaris, Galle Fort & the Ramayana Trail.",
+    "Explore 10 complete Sri Lanka private-driver itineraries—from the 7-day Classic Discovery to Yala safaris, Galle Fort & the Ramayana Trail.",
   alternates: {
     canonical: "/itineraries",
   },

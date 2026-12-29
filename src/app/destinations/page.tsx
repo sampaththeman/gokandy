@@ -6,7 +6,7 @@ import { DESTINATIONS } from "@/data/site";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "Sri Lanka Destinations Guide | Kandy, Sigiriya, Ella, Galle & Yala",
+  title: { absolute: "Sri Lanka Destinations Guide | Go Kandy Taxi" },
   description:
     "Explore Sri Lanka's top destinations with Go Kandy Taxi: travel times from Colombo Airport, best seasons to visit, and curated highlights.",
   alternates: { canonical: "/destinations" },
@@ -46,6 +46,8 @@ export default function DestinationsPage() {
                 src={dest.image}
                 alt={`${dest.name}, Sri Lanka`}
                 fill
+                preload={idx === 0}
+                fetchPriority={idx === 0 ? "high" : "auto"}
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 42vw"
               />

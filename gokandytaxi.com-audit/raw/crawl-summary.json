@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "start_url": "https://gokandytaxi.com/",
+    "canonical_host": "gokandytaxi.com",
+    "pages_crawled": 18,
+    "max_pages": 60,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 18,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 18
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://gokandytaxi.com/about",
+      "https://gokandytaxi.com/contact",
+      "https://gokandytaxi.com/privacy-policy",
+      "https://gokandytaxi.com/terms"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://gokandytaxi.com/",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/about",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/contact",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/destinations",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "inlinks": 17
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "inlinks": 3
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+        "inlinks": 4
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "inlinks": 4
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "inlinks": 4
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "inlinks": 6
+      },
+      {
+        "url": "https://gokandytaxi.com/",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/about",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/contact",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/destinations",
+        "inlinks": 17
+      },
+      {
+        "url": "https://gokandytaxi.com/itineraries",
+        "inlinks": 17
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://gokandytaxi.com/",
+      "final_url": "https://gokandytaxi.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
+      "title_len": 65,
+      "meta_description": "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport (CMB) transfers, bespoke multi-day Sri Lanka itineraries, and verified local chauffeurs based in Kandy.",
+      "desc_len": 172,
+      "h1": [
+        "Discover Sri Lanka. Travel Beyond Ordinary."
+      ],
+      "h1_count": 1,
+      "word_count": 1619,
+      "canonical": null,
+      "inlinks": 17,
+      "outlinks": 13,
+      "images_total": 15,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TaxiService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/about",
+      "final_url": "https://gokandytaxi.com/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About Go Kandy Taxi & Tours | Trusted Kandy Chauffeurs | Go Kandy Taxi & Tours",
+      "title_len": 78,
+      "meta_description": "Based at 325A William Gopallawa Mawatha, Kandy, Go Kandy Taxi & Tours provides 24/7 airport transfers and verified private drivers across Sri Lanka.",
+      "desc_len": 148,
+      "h1": [
+        "About Go Kandy Taxi & Tours"
+      ],
+      "h1_count": 1,
+      "word_count": 237,
+      "canonical": "https://gokandytaxi.com/about",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/contact",
+      "final_url": "https://gokandytaxi.com/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact Go Kandy Taxi & Tours | 24/7 WhatsApp & Dispatch | Go Kandy Taxi & Tours",
+      "title_len": 80,
+      "meta_description": "Contact Go Kandy Taxi & Tours in Kandy, Sri Lanka. 24/7 airport transfer & private chauffeur enquiries via WhatsApp (+94 71 920 8165) or info@gokandytaxi.com.",
+      "desc_len": 158,
+      "h1": [
+        "Contact Go Kandy Taxi"
+      ],
+      "h1_count": 1,
+      "word_count": 148,
+      "canonical": "https://gokandytaxi.com/contact",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/destinations",
+      "final_url": "https://gokandytaxi.com/destinations",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Destinations Guide | Kandy, Sigiriya, Ella, Galle & Yala | Go Kandy Taxi & Tours",
+      "title_len": 90,
+      "meta_description": "Explore Sri Lanka's top destinations with Go Kandy Taxi: travel times from Colombo Airport, best seasons to visit, and curated highlights.",
+      "desc_len": 138,
+      "h1": [
+        "Explore Sri Lanka With a Local Driver"
+      ],
+      "h1_count": 1,
+      "word_count": 539,
+      "canonical": "https://gokandytaxi.com/destinations",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 8,
+      "images_content_total": 8,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries",
+      "final_url": "https://gokandytaxi.com/itineraries",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Tour Itineraries | 10 Curated Private Chauffeur Routes | Go Kandy Taxi & Tours",
+      "title_len": 88,
+      "meta_description": "Explore 10 complete Sri Lanka private driver itineraries\u2014from our 7-day Classic Discovery and 5-day Hill Country Escape to Yala Safaris, Galle Fort & the Ramayana Trail.",
+      "desc_len": 169,
+      "h1": [
+        "Curated Sri Lanka Itineraries"
+      ],
+      "h1_count": 1,
+      "word_count": 722,
+      "canonical": "https://gokandytaxi.com/itineraries",
+      "inlinks": 17,
+      "outlinks": 17,
+      "images_total": 10,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+      "final_url": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka 7 Day Itinerary | Classic Sri Lanka Discovery Private Tour | Go Kandy Taxi & Tours",
+      "title_len": 92,
+      "meta_description": "Explore the ultimate Sri Lanka 7 day itinerary with a private chauffeur: Colombo Airport, Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp.",
+      "desc_len": 164,
+      "h1": [
+        "Classic Sri Lanka Discovery"
+      ],
+      "h1_count": 1,
+      "word_count": 926,
+      "canonical": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+      "inlinks": 17,
+      "outlinks": 13,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+      "final_url": "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Cultural Triangle Tour | Anuradhapura, Polonnaruwa & Sigiriya 6 Days | Go Kandy Taxi & Tours",
+      "title_len": 102,
+      "meta_description": "Discover Sri Lanka's UNESCO Ancient Kingdoms in 6 days with a private chauffeur: Anuradhapura, Mihintale, Sigiriya, Polonnaruwa, Dambulla & Kandy.",
+      "desc_len": 146,
+      "h1": [
+        "Cultural Triangle & Ancient Kingdoms"
+      ],
+      "h1_count": 1,
+      "word_count": 613,
+      "canonical": "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+      "final_url": "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Trincomalee & East Coast Sri Lanka Tour 6 Days | Nilaveli & Pasikudah | Go Kandy Taxi & Tours",
+      "title_len": 93,
+      "meta_description": "Escape the monsoon from May to October on our 6-day East Coast Sri Lanka tour: Sigiriya, Trincomalee, Nilaveli Beach, Pigeon Island & Pasikudah.",
+      "desc_len": 144,
+      "h1": [
+        "East Coast & Trincomalee Escape"
+      ],
+      "h1_count": 1,
+      "word_count": 485,
+      "canonical": "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+      "inlinks": 3,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+      "final_url": "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "12 Day Sri Lanka Itinerary | Grand Island Loop Private Chauffeur Tour | Go Kandy Taxi & Tours",
+      "title_len": 93,
+      "meta_description": "The complete 12-day Sri Lanka itinerary with your private driver: Sigiriya, Polonnaruwa, Kandy, Nuwara Eliya, Ella, Yala Safari, Mirissa & Galle Fort.",
+      "desc_len": 150,
+      "h1": [
+        "Grand Sri Lanka Island Loop"
+      ],
+      "h1_count": 1,
+      "word_count": 701,
+      "canonical": "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+      "inlinks": 6,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/hill-country-escape",
+      "final_url": "https://gokandytaxi.com/itineraries/hill-country-escape",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Hill Country Tour | Kandy, Nuwara Eliya & Ella 5-Day Itinerary | Go Kandy Taxi & Tours",
+      "title_len": 96,
+      "meta_description": "Experience our 5-day Hill Country Escape: Kandy, Nuwara Eliya, Horton Plains & World's End, Ella Nine Arch Bridge, and Ravana Falls with a private driver.",
+      "desc_len": 154,
+      "h1": [
+        "Hill Country Escape"
+      ],
+      "h1_count": 1,
+      "word_count": 753,
+      "canonical": "https://gokandytaxi.com/itineraries/hill-country-escape",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+      "final_url": "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Kandy 3 Day Tour Package | Pinnawala, Temple of the Tooth & Ramboda Falls | Go Kandy Taxi & Tours",
+      "title_len": 97,
+      "meta_description": "Short 3-day private tour from Colombo Airport to Pinnawala Elephant Orphanage, Kandy Temple of the Tooth, Peradeniya Gardens & Ramboda Tea Country.",
+      "desc_len": 147,
+      "h1": [
+        "Kandy Heritage, Pinnawala & Tea Country"
+      ],
+      "h1_count": 1,
+      "word_count": 436,
+      "canonical": "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+      "inlinks": 4,
+      "outlinks": 13,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+      "final_url": "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Honeymoon Itinerary 8 Days | Tea Country, Ella & Galle Fort | Go Kandy Taxi & Tours",
+      "title_len": 93,
+      "meta_description": "An intimate 8-day Sri Lanka honeymoon and luxury private chauffeur itinerary through Kandy, Hatton tea bungalows, Ella, Tangalle & Galle Fort.",
+      "desc_len": 142,
+      "h1": [
+        "Romantic Sri Lanka & Boutique Tea Trails"
+      ],
+      "h1_count": 1,
+      "word_count": 542,
+      "canonical": "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+      "inlinks": 4,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+      "final_url": "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Ramayana Tour 6 Days | Munneswaram, Seetha Amman & Ravana Falls | Go Kandy Taxi & Tours",
+      "title_len": 97,
+      "meta_description": "Embark on a respectful 6-day Ramayana Trail in Sri Lanka with a private chauffeur: Munneswaram, Manavari, Kandy, Seetha Amman Temple, Hakgala & Kataragama.",
+      "desc_len": 155,
+      "h1": [
+        "Ramayana Trail & Spiritual Sri Lanka"
+      ],
+      "h1_count": 1,
+      "word_count": 585,
+      "canonical": "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+      "final_url": "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Southern Sri Lanka Tour 5 Days | Galle Fort, Mirissa & Bentota Private Driver | Go Kandy Taxi & Tours",
+      "title_len": 101,
+      "meta_description": "Explore Sri Lanka's sun-kissed south coast in 5 days with a private chauffeur: Bentota, Galle Dutch Fort, Unawatuna, Mirissa whale watching & Weligama.",
+      "desc_len": 151,
+      "h1": [
+        "Southern Coast & Galle Fort Retreat"
+      ],
+      "h1_count": 1,
+      "word_count": 583,
+      "canonical": "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+      "inlinks": 17,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+      "final_url": "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sri Lanka Wildlife Safari Tour 6 Days | Udawalawe, Yala & Mirissa | Go Kandy Taxi & Tours",
+      "title_len": 89,
+      "meta_description": "Track leopards in Yala, wild elephants in Udawalawe, and blue whales off Mirissa on this 6-day Sri Lanka wildlife private chauffeur expedition.",
+      "desc_len": 143,
+      "h1": [
+        "Wildlife & Yala Safari Expedition"
+      ],
+      "h1_count": 1,
+      "word_count": 587,
+      "canonical": "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+      "inlinks": 4,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "TouristTrip"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/privacy-policy",
+      "final_url": "https://gokandytaxi.com/privacy-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy | Go Kandy Taxi & Tours",
+      "title_len": 38,
+      "meta_description": "Privacy Policy for Go Kandy Taxi & Tours, Kandy, Sri Lanka.",
+      "desc_len": 59,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 162,
+      "canonical": "https://gokandytaxi.com/privacy-policy",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/services",
+      "final_url": "https://gokandytaxi.com/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Taxi & Chauffeur Services | Colombo Airport Transfers & Private Drivers | Go Kandy Taxi & Tours",
+      "title_len": 95,
+      "meta_description": "24/7 Colombo Airport (CMB) transfers, private English-speaking chauffeur hire, and air-conditioned sedan, SUV & family van rentals across Sri Lanka.",
+      "desc_len": 148,
+      "h1": [
+        "Our Private Chauffeur & Taxi Services"
+      ],
+      "h1_count": 1,
+      "word_count": 353,
+      "canonical": "https://gokandytaxi.com/services",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://gokandytaxi.com/terms",
+      "final_url": "https://gokandytaxi.com/terms",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Terms of Service | Go Kandy Taxi & Tours",
+      "title_len": 40,
+      "meta_description": "Terms of Service for Go Kandy Taxi & Tours, Kandy, Sri Lanka.",
+      "desc_len": 61,
+      "h1": [
+        "Terms of Service"
+      ],
+      "h1_count": 1,
+      "word_count": 131,
+      "canonical": "https://gokandytaxi.com/terms",
+      "inlinks": 17,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    }
+  ]
+}

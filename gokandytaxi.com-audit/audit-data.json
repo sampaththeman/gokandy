@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.0",
+  "meta": {
+    "tool": "claude-seo",
+    "command": "/seo audit",
+    "generated_at": "2026-12-29",
+    "data_tier": "free",
+    "credentials": { "google": false, "bing": false, "dataforseo": false, "matomo": false, "posthog": false }
+  },
+  "domain": "gokandytaxi.com",
+  "audited_at": "2026-12-29",
+  "data_tier": "free",
+  "business_type": "local_service_tourism",
+  "pages_analyzed": 18,
+  "health_score": 76,
+  "category_scores": {
+    "technical_seo": 85,
+    "content_quality": 78,
+    "on_page_seo": 75,
+    "schema": 70,
+    "performance": 75,
+    "ai_search_readiness": 60,
+    "images": 80
+  },
+  "category_weights": {
+    "technical_seo": 0.22,
+    "content_quality": 0.23,
+    "on_page_seo": 0.20,
+    "schema": 0.10,
+    "performance": 0.10,
+    "ai_search_readiness": 0.10,
+    "images": 0.05
+  },
+  "measurement_notes": {
+    "crux_field_data": "unavailable (no Google API credentials; domain ~2 weeks old)",
+    "keyword_volumes": "unmeasured (free discovery only)",
+    "backlinks": "Common Crawl scan exceeded 500 MiB limit; no domain rank returned",
+    "performance_score": "lab/heuristic estimate, not field data"
+  },
+  "findings": [
+    {
+      "id": "offsite-entity-footprint",
+      "category": "ai_search_readiness",
+      "severity": "High",
+      "summary": "Brand 'Go Kandy Taxi & Tours' does not surface in organic search or AI answers; no backlinks; ~2-week-old domain.",
+      "evidence": "WebSearch for brand + 2 service queries returned only aggregators (Lakpura, Kiwitaxi, GoWithGuide, TripAdvisor). Common Crawl returned no rank. Sitemap lastmod all 2026-12-15.",
+      "verify": "Connect GSC; branded impressions > 0 confirms indexation. Re-run brand WebSearch in 30 days.",
+      "leading_indicator": "Branded-search impressions in GSC"
+    },
+    {
+      "id": "schema-sameas-missing",
+      "category": "schema",
+      "severity": "High",
+      "summary": "TaxiService schema omits sameAs/image/priceRange/areaServed though social + TripAdvisor URLs exist in config.",
+      "evidence": "home-jsonld.json TaxiService keys = name,url,telephone,email,address,geo,openingHours,aggregateRating only.",
+      "verify": "Rich Results Test shows sameAs after fix.",
+      "leading_indicator": "Entity/Knowledge signals over time"
+    },
+    {
+      "id": "title-too-long",
+      "category": "on_page_seo",
+      "severity": "Medium",
+      "summary": "All 7 checked page titles exceed ~60 chars (65-95); template double-brands already-branded titles.",
+      "evidence": "page_checks title_length: home 65, about 78, contact 80, destinations 90, itineraries 88, services 95, classic-discovery 92.",
+      "verify": "SERP snippet no longer truncates; GSC CTR.",
+      "leading_indicator": "Organic CTR"
+    },
+    {
+      "id": "missing-canonical-home",
+      "category": "technical_seo",
+      "severity": "Medium",
+      "summary": "Homepage has no canonical tag (layout default sets none; home has no metadata export). Interior pages set their own.",
+      "evidence": "page_checks home canonical_status = missing; interior pages = self.",
+      "verify": "view-source of / shows rel=canonical.",
+      "leading_indicator": "No duplicate URL selection in GSC"
+    },
+    {
+      "id": "aggregaterating-unverified",
+      "category": "schema",
+      "severity": "Medium",
+      "summary": "Self-asserted aggregateRating 4.8/20 (hard-coded in site.ts, no Review objects). Real Place ID exists so may be genuine; must mirror live GBP; self-serving rating earns no SERP stars.",
+      "evidence": "src/data/site.ts googleRating; writeReviewUrl placeid=ChIJa97FKJpo4zoR3OltZqiz1og; no Review in JSON-LD.",
+      "verify": "Compare to live Google Business Profile.",
+      "leading_indicator": "GBP review count/value"
+    },
+    {
+      "id": "lazy-lcp-heroes",
+      "category": "performance",
+      "severity": "Medium",
+      "summary": "Above-the-fold hero images on /about, /destinations, /itineraries are lazy-loaded (no priority).",
+      "evidence": "page_checks first-image-lazy-loaded on 3 pages; source Image fill without priority.",
+      "verify": "PSI LCP element no longer lazy.",
+      "leading_indicator": "Field LCP < 2.5s"
+    },
+    {
+      "id": "meta-description-too-long",
+      "category": "on_page_seo",
+      "severity": "Medium",
+      "summary": "3 meta descriptions exceed 160 chars (home 172, itineraries 169, classic-discovery 164).",
+      "evidence": "page_checks meta_description_length.",
+      "verify": "Snippet shows full description.",
+      "leading_indicator": "CTR"
+    },
+    {
+      "id": "og-url-mismatch",
+      "category": "on_page_seo",
+      "severity": "Low",
+      "summary": "og:url hard-coded to homepage; 5 static pages emit og:url != canonical.",
+      "evidence": "page_checks og-url-differs-from-canonical on about,contact,destinations,itineraries,services.",
+      "verify": "OG debugger per page.",
+      "leading_indicator": "Clean social shares"
+    },
+    {
+      "id": "no-llms-txt",
+      "category": "ai_search_readiness",
+      "severity": "Low",
+      "summary": "No llms.txt (optional; ignored by Google Search).",
+      "evidence": "agentic_check llms-txt status 404.",
+      "verify": "GET /llms.txt returns 200.",
+      "leading_indicator": "n/a"
+    },
+    {
+      "id": "faqpage-info",
+      "category": "schema",
+      "severity": "Low",
+      "summary": "FAQPage on home + itinerary pages. Informational only: Google retired FAQ rich results for all sites on 2026-05-07. Keep; no removal needed.",
+      "evidence": "home-jsonld FAQPage with 6 questions; itinerary [slug] FAQPage.",
+      "verify": "n/a",
+      "leading_indicator": "n/a"
+    }
+  ],
+  "keyword_opportunities": [
+    { "keyword": "colombo airport to kandy taxi", "intent": "transactional", "source": "service + onsite n-gram", "volume": "unmeasured", "difficulty": "unmeasured", "target_page": "/services", "note": "Core transfer money-term; aggregators (Lakpura, Kiwitaxi, 12Go) dominate. Needs a dedicated, pricing-rich landing section." },
+    { "keyword": "sri lanka private driver", "intent": "commercial", "source": "onsite n-gram (freq 40)", "volume": "unmeasured", "difficulty": "unmeasured", "target_page": "/", "note": "Primary brand theme; broad and competitive." },
+    { "keyword": "sri lanka 7 day itinerary private driver", "intent": "commercial", "source": "itinerary pages", "volume": "unmeasured", "difficulty": "unmeasured", "target_page": "/itineraries/classic-sri-lanka-discovery", "note": "Long-tail, lower competition, strong existing page." },
+    { "keyword": "kandy chauffeur service", "intent": "commercial", "source": "onsite", "volume": "unmeasured", "difficulty": "unmeasured", "target_page": "/about", "note": "Local + brand-defining." },
+    { "keyword": "sri lanka hill country tour kandy nuwara eliya ella", "intent": "commercial", "source": "itinerary", "volume": "unmeasured", "difficulty": "unmeasured", "target_page": "/itineraries/hill-country-escape", "note": "Specific, achievable long-tail." }
+  ],
+  "paa_and_questions": [
+    "How much is a private taxi from Colombo Airport (CMB) to Kandy?",
+    "Are your drivers English-speaking and experienced?",
+    "How long is the drive from Colombo airport to Kandy?",
+    "Can I customise a multi-day Sri Lanka itinerary?",
+    "What vehicle types are available (sedan, SUV, van)?"
+  ],
+  "assistant_visibility": {
+    "method": "WebSearch proxy (3 queries, free tier)",
+    "brand_surfaced": false,
+    "notes": "Brand name returns no result; service queries return only aggregators. No live-assistant scraper available on free tier.",
+    "competitors_cited": ["lakpura.com", "kiwitaxi.com", "gowithguide.com", "12go.asia", "tripadvisor.com", "travel-buddies.com"]
+  },
+  "limitations": [
+    "No Google credentials: CrUX field CWV, GSC indexation, and GA4 traffic are unmeasured.",
+    "Keyword volume and difficulty are unmeasured (free discovery only).",
+    "Common Crawl backlink scan exceeded its download limit; no referring-domain data.",
+    "Assistant visibility assessed via WebSearch proxy, not a live AI-answer scraper.",
+    "Performance score is a lab/heuristic estimate, not field data."
+  ],
+  "fix_kit": "fixes/FIX-KIT.md",
+  "strengths": [
+    "Server-rendered content (1769 words visible without JS)",
+    "Content quality score 98/100 (no filler, no AI patterns)",
+    "100% image alt coverage",
+    "Clean crawl: 18/18 HTTP 200, no broken links, redirects, or orphans",
+    "TouristTrip + ItemList schema on all 10 itinerary detail pages",
+    "Clean flat keyword-aligned URL structure, even internal linking"
+  ]
+}

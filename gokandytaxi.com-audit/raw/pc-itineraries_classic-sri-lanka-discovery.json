@@ -1,0 +1,121 @@
+{
+  "url": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "Sri Lanka 7 Day Itinerary | Classic Sri Lanka Discovery Private Tour | Go Kandy Taxi & Tours",
+    "title_length": 92,
+    "title_count": 1,
+    "meta_description": "Explore the ultimate Sri Lanka 7 day itinerary with a private chauffeur: Colombo Airport, Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp.",
+    "meta_description_length": 164,
+    "h1": [
+      "Classic Sri Lanka Discovery"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "content_total": 1,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 1,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 35,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 63,
+      "query_params": []
+    },
+    "html_bytes": 124638,
+    "dom": {
+      "nodes": 580,
+      "max_depth": 16,
+      "max_children": 36,
+      "widest_element": "body"
+    },
+    "open_graph": {
+      "og:title": "Sri Lanka 7 Day Itinerary | Classic Sri Lanka Discovery Private Tour",
+      "og:description": "Explore the ultimate Sri Lanka 7 day itinerary with a private chauffeur: Colombo Airport, Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp.",
+      "og:url": "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+      "og:image": "https://gokandytaxi.com/images/destinations/sigiriya.jpg",
+      "og:image:width": "1280",
+      "og:image:height": "853",
+      "og:image:alt": "Aerial view of Sigiriya Lion Rock Fortress surrounded by lush Sri Lankan jungle"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 920,
+    "words_measured": true,
+    "title_relevance": 0.91,
+    "description_relevance": 0.89
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "92 characters: Sri Lanka 7 Day Itinerary | Classic Sri Lanka Discovery Private Tour | Go Kandy Taxi & Tours"
+    },
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "164 characters: Explore the ultimate Sri Lanka 7 day itinerary with a private chauffeur: Colombo Airport, Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp."
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "1 of 1 images: /_next/image?url=%2Fimages%2Fdestinations%2Fsigiriya.jpg&...",
+      "count": 1
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 0,
+    "total": 3,
+    "checks_run": 49
+  }
+}

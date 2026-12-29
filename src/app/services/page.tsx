@@ -12,7 +12,7 @@ import { SITE_CONFIG, VEHICLES } from "@/data/site";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "Taxi & Chauffeur Services | Colombo Airport Transfers & Private Drivers",
+  title: { absolute: "Airport Transfers & Chauffeur Hire | Go Kandy Taxi" },
   description:
     "24/7 Colombo Airport (CMB) transfers, private English-speaking chauffeur hire, and air-conditioned sedan, SUV & family van rentals across Sri Lanka.",
   alternates: { canonical: "/services" },

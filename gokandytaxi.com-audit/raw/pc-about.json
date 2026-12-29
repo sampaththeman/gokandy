@@ -1,0 +1,130 @@
+{
+  "url": "https://gokandytaxi.com/about",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "About Go Kandy Taxi & Tours | Trusted Kandy Chauffeurs | Go Kandy Taxi & Tours",
+    "title_length": 78,
+    "title_count": 1,
+    "meta_description": "Based at 325A William Gopallawa Mawatha, Kandy, Go Kandy Taxi & Tours provides 24/7 airport transfers and verified private drivers across Sri Lanka.",
+    "meta_description_length": 148,
+    "h1": [
+      "About Go Kandy Taxi & Tours"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://gokandytaxi.com/about",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "content_total": 1,
+      "control_total": 0,
+      "decorative_total": 0,
+      "missing_alt": 0,
+      "control_missing_alt": 0,
+      "decorative_missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 1,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 30,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 29,
+      "query_params": []
+    },
+    "html_bytes": 61736,
+    "dom": {
+      "nodes": 265,
+      "max_depth": 11,
+      "max_children": 32,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
+      "og:description": "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport transfers and curated private tours across Sri Lanka.",
+      "og:url": "https://gokandytaxi.com",
+      "og:site_name": "Go Kandy Taxi & Tours",
+      "og:locale": "en_US",
+      "og:image": "https://gokandytaxi.com/images/destinations/hero-ella.jpg",
+      "og:image:width": "1600",
+      "og:image:height": "1067",
+      "og:image:alt": "Scenic Nine Arch Bridge in Ella, Sri Lanka - Go Kandy Taxi & Tours",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 0,
+    "jsonld_invalid": 0,
+    "word_count": 228,
+    "words_measured": true,
+    "title_relevance": 0.8,
+    "description_relevance": 0.94
+  },
+  "findings": [
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "78 characters: About Go Kandy Taxi & Tours | Trusted Kandy Chauffeurs | Go Kandy Taxi & Tours"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "1 of 1 images: /_next/image?url=%2Fimages%2Fdestinations%2Fkandy.jpg&w=3...",
+      "count": 1
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on /_next/image?url=%2Fimages%2Fdestinations%2Fkandy.jpg&w=3840&q=75"
+    },
+    {
+      "id": "og-url-differs-from-canonical",
+      "severity": "Low",
+      "message": "og:url differs from the canonical, so social shares may point at a different URL than search engines use.",
+      "evidence": "og:url https://gokandytaxi.com vs canonical https://gokandytaxi.com/about (a trailing slash difference alone is tolerated)"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 1,
+    "total": 4,
+    "checks_run": 49
+  }
+}

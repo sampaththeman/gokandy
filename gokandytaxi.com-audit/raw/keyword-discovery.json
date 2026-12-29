@@ -1,0 +1,1275 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 40,
+      "doc_frequency": 17,
+      "relevance_score": 462.0,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/services",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "private chauffeur",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 11,
+      "relevance_score": 82.5,
+      "cluster": "private",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "keyword": "go kandy taxi",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 5,
+      "relevance_score": 47.87,
+      "cluster": "kandy",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "go kandy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 5,
+      "relevance_score": 41.62,
+      "cluster": "kandy",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "kandy taxi",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 5,
+      "relevance_score": 41.62,
+      "cluster": "kandy",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "kandy taxi tours",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 33.35,
+      "cluster": "kandy",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "galle fort",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 30.0,
+      "cluster": "galle",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "taxi tours",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 29.0,
+      "cluster": "taxi",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "tour days",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "tour",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ]
+    },
+    {
+      "keyword": "colombo airport",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 23.62,
+      "cluster": "airport",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "keyword": "sri lanka tour",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 21.13,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "day sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 4,
+      "relevance_score": 20.7,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ]
+    },
+    {
+      "keyword": "private driver",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 20.25,
+      "cluster": "private",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "lanka tour",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 18.38,
+      "cluster": "lanka",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "day sri",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 4,
+      "relevance_score": 18.0,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ]
+    },
+    {
+      "keyword": "hill country",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "country",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ]
+    },
+    {
+      "keyword": "explore sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 14.09,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "nuwara eliya",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 13.12,
+      "cluster": "nuwara",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ]
+    },
+    {
+      "keyword": "hill country escape",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 12.94,
+      "cluster": "country",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ]
+    },
+    {
+      "keyword": "explore sri",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 12.25,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "sri lanka itineraries",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 12.08,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries"
+      ]
+    },
+    {
+      "keyword": "country escape",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 11.25,
+      "cluster": "country",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ]
+    },
+    {
+      "keyword": "ramayana trail",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 11.25,
+      "cluster": "trail",
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka"
+      ]
+    },
+    {
+      "keyword": "day itinerary",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 11.25,
+      "cluster": "day",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ]
+    },
+    {
+      "keyword": "east coast",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "coast",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah"
+      ]
+    },
+    {
+      "keyword": "privacy policy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "privacy",
+      "urls": [
+        "https://gokandytaxi.com/privacy-policy"
+      ]
+    },
+    {
+      "keyword": "classic sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery"
+      ]
+    },
+    {
+      "keyword": "sri lanka discovery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery"
+      ]
+    },
+    {
+      "keyword": "lanka itineraries",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.5,
+      "cluster": "lanka",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries"
+      ]
+    },
+    {
+      "keyword": "tea country",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 10.5,
+      "cluster": "country",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat"
+      ]
+    },
+    {
+      "keyword": "lanka tour days",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "lanka",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "contact go kandy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "kandy",
+      "urls": [
+        "https://gokandytaxi.com/contact"
+      ]
+    },
+    {
+      "keyword": "terms of service",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "terms",
+      "urls": [
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "keyword": "classic sri",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery"
+      ]
+    },
+    {
+      "keyword": "cultural triangle",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "cultural",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms"
+      ]
+    },
+    {
+      "keyword": "island loop",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "island",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop"
+      ]
+    },
+    {
+      "keyword": "lanka discovery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "lanka",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery"
+      ]
+    },
+    {
+      "keyword": "yala safari",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "yala",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ]
+    },
+    {
+      "keyword": "contact go",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "go",
+      "urls": [
+        "https://gokandytaxi.com/contact"
+      ]
+    },
+    {
+      "keyword": "ancient kingdoms",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 7.5,
+      "cluster": "kingdoms",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms"
+      ]
+    },
+    {
+      "keyword": "discover sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 6.9,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms"
+      ]
+    },
+    {
+      "keyword": "airport transfers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 6.75,
+      "cluster": "airport",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "keyword": "private drivers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 6.75,
+      "cluster": "private",
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "keyword": "private tour",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 6.75,
+      "cluster": "private",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala"
+      ]
+    },
+    {
+      "keyword": "ravana falls",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 6.75,
+      "cluster": "falls",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka"
+      ]
+    },
+    {
+      "keyword": "12 day sri",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop"
+      ]
+    },
+    {
+      "keyword": "coast galle fort",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "galle",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "keyword": "coast sri lanka",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah"
+      ]
+    },
+    {
+      "keyword": "cultural triangle ancient",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "cultural",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms"
+      ]
+    },
+    {
+      "keyword": "east coast sri",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "sri",
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does sri lanka work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/services",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is sri lanka?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/services",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "How does private chauffeur work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "question": "What is private chauffeur?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition",
+        "https://gokandytaxi.com/services"
+      ]
+    },
+    {
+      "question": "How does go kandy taxi work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "How does go kandy work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "How does kandy taxi work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is go kandy taxi?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is go kandy?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is kandy taxi?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "How does galle fort work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "question": "How does kandy taxi tours work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "How does taxi tours work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is galle fort?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ]
+    },
+    {
+      "question": "What is kandy taxi tours?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    },
+    {
+      "question": "What is taxi tours?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact",
+        "https://gokandytaxi.com/privacy-policy",
+        "https://gokandytaxi.com/terms"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "sri lanka",
+      "page_count": 12,
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/destinations",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/cultural-triangle-ancient-kingdoms",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/itineraries/hill-country-escape",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "private chauffeur",
+      "page_count": 4,
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/grand-sri-lanka-island-loop",
+        "https://gokandytaxi.com/services"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tour days",
+      "page_count": 4,
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/ramayana-trail-spiritual-sri-lanka",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort",
+        "https://gokandytaxi.com/itineraries/wildlife-yala-safari-expedition"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "lanka tour",
+      "page_count": 3,
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sri lanka tour",
+      "page_count": 3,
+      "urls": [
+        "https://gokandytaxi.com/itineraries",
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "day itinerary",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/itineraries/classic-sri-lanka-discovery",
+        "https://gokandytaxi.com/itineraries/hill-country-escape"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "galle fort",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "go kandy",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "go kandy taxi",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "kandy taxi",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "kandy taxi tours",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lanka itineraries",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "lanka tour days",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/itineraries/east-coast-trincomalee-pasikudah",
+        "https://gokandytaxi.com/itineraries/southern-coast-galle-fort"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "sri lanka itineraries",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/",
+        "https://gokandytaxi.com/itineraries"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "taxi tours",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/about",
+        "https://gokandytaxi.com/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tea country",
+      "page_count": 2,
+      "urls": [
+        "https://gokandytaxi.com/itineraries/kandy-cultural-city-pinnawala",
+        "https://gokandytaxi.com/itineraries/luxury-honeymoon-scenic-retreat"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

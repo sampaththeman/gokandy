@@ -1,0 +1,59 @@
+{
+  "url": "https://gokandytaxi.com/robots.txt",
+  "status_code": 200,
+  "content": "User-Agent: *\nAllow: /\n\nSitemap: https://gokandytaxi.com/sitemap.xml\n",
+  "raw_content": null,
+  "is_spa": null,
+  "extracted_text": null,
+  "publication_date": null,
+  "accessibility_tree": null,
+  "accessibility_error": null,
+  "accessibility_partial": false,
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Access-Control-Allow-Origin": "*",
+    "Age": "0",
+    "Cache-Control": "public, max-age=0, must-revalidate",
+    "Content-Disposition": "inline; filename=\"robots.txt\"",
+    "Content-Length": "69",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Date": "Tue, 29 Dec 2026 02:16:02 GMT",
+    "Etag": "\"dd054524bf961b9679b1b11f7348a522\"",
+    "Last-Modified": "Tue, 29 Dec 2026 02:16:02 GMT",
+    "Server": "Vercel",
+    "Strict-Transport-Security": "max-age=63072000",
+    "X-Matched-Path": "/robots.txt",
+    "X-Vercel-Cache": "MISS",
+    "X-Vercel-Id": "sin1::n2bh6-1798510561697-0005916789e7"
+  },
+  "redirect_chain": [],
+  "console_errors": [],
+  "render_diagnostics": [],
+  "render_engine": null,
+  "render_ms": null,
+  "mode_used": "raw",
+  "too_large": false,
+  "error": null,
+  "ttfb_ms": 602,
+  "response_time_ms": 602,
+  "fetch_duration_ms": 719,
+  "content_bytes": 69,
+  "structured_data": {
+    "block_count": 0,
+    "processed_count": 0,
+    "total_bytes": 0,
+    "truncated": false,
+    "blocks": []
+  },
+  "truncation": {
+    "limit": null,
+    "fields": {
+      "content": {
+        "original_chars": 69,
+        "returned_chars": 69,
+        "truncated": false
+      }
+    }
+  },
+  "output_written": false
+}
