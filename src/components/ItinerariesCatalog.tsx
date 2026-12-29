@@ -55,7 +55,7 @@ export function ItinerariesCatalog({
 
       {/* Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {filtered.map((tour) => (
+        {filtered.map((tour, index) => (
           <article
             key={tour.slug}
             className="group flex flex-col rounded-3xl bg-white border border-forest/10 overflow-hidden shadow-sm hover:shadow-xl transition-all"
@@ -68,6 +68,8 @@ export function ItinerariesCatalog({
                 src={tour.heroImage}
                 alt={tour.heroAlt}
                 fill
+                preload={index === 0}
+                fetchPriority={index === 0 ? "high" : "auto"}
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />

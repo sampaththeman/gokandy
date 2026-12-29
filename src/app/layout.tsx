@@ -22,12 +22,13 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
+  alternates: { canonical: "/" },
   title: {
-    default: "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
+    default: "Sri Lanka Private Driver & Tours | Go Kandy Taxi",
     template: "%s | Go Kandy Taxi & Tours",
   },
   description:
-    "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport (CMB) transfers, bespoke multi-day Sri Lanka itineraries, and verified local chauffeurs based in Kandy.",
+    "Explore Sri Lanka with your own private driver. 24/7 Colombo Airport (CMB) transfers, bespoke multi-day tours, and verified Kandy-based chauffeurs.",
   keywords: [
     "Sri Lanka private driver",
     "Kandy taxi service",
@@ -40,7 +41,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: SITE_CONFIG.url,
     siteName: SITE_CONFIG.name,
     title: "Go Kandy Taxi & Tours | Private Chauffeur & Sri Lanka Itineraries",
     description:

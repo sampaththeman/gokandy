@@ -35,7 +35,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: tour.seoTitle,
+    title: { absolute: tour.seoTitle },
     description: tour.metaDescription,
     keywords: [tour.seoKeyword, tour.title, "Sri Lanka private driver", "Go Kandy Taxi"],
     alternates: {
@@ -126,7 +126,8 @@ export default async function ItineraryDetailPage({
             src={tour.heroImage}
             alt={tour.heroAlt}
             fill
-            priority
+            preload
+            fetchPriority="high"
             className="object-cover opacity-45"
             sizes="100vw"
           />

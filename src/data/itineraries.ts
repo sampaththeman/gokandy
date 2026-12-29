@@ -49,7 +49,7 @@ export const ITINERARIES: Itinerary[] = [
     shortTitle: "Classic Sri Lanka Discovery",
     seoTitle: "Sri Lanka 7 Day Itinerary | Classic Sri Lanka Discovery Private Tour",
     metaDescription:
-      "Explore the ultimate Sri Lanka 7 day itinerary with a private chauffeur: Colombo Airport, Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp.",
+      "Explore the ultimate Sri Lanka 7-day itinerary with a private chauffeur: Sigiriya, Dambulla, Kandy, Nuwara Eliya, Ella & Colombo. Book on WhatsApp.",
     duration: "7 Days / 6 Nights",
     daysCount: 7,
     route: "Colombo Airport → Sigiriya → Dambulla → Kandy → Nuwara Eliya → Ella → Colombo",

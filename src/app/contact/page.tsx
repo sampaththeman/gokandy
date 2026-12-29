@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/ContactForm";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "Contact Go Kandy Taxi & Tours | 24/7 WhatsApp & Dispatch",
+  title: { absolute: "Contact Go Kandy Taxi | 24/7 Kandy Dispatch" },
   description:
     "Contact Go Kandy Taxi & Tours in Kandy, Sri Lanka. 24/7 airport transfer & private chauffeur enquiries via WhatsApp (+94 71 920 8165) or info@gokandytaxi.com.",
   alternates: { canonical: "/contact" },

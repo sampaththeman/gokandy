@@ -6,7 +6,7 @@ import { SITE_CONFIG, GENUINE_TESTIMONIALS } from "@/data/site";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "About Go Kandy Taxi & Tours | Trusted Kandy Chauffeurs",
+  title: { absolute: "About Go Kandy Taxi | Trusted Kandy Chauffeurs" },
   description:
     "Based at 325A William Gopallawa Mawatha, Kandy, Go Kandy Taxi & Tours provides 24/7 airport transfers and verified private drivers across Sri Lanka.",
   alternates: { canonical: "/about" },
@@ -42,6 +42,8 @@ export default function AboutPage() {
               src="/images/destinations/kandy.jpg"
               alt="Temple of the Sacred Tooth Relic in Kandy, Sri Lanka"
               fill
+              preload
+              fetchPriority="high"
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
             />
